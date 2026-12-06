@@ -1,0 +1,13 @@
+{
+  // Cloudflare Worker for the ListedIn family page (static assets only)
+  "name": "mainpage2",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  },
+  "workers_dev": true,
+  // listedin.org must be a zone in this Cloudflare account
+  "routes": [
+    { "pattern": "fam.listedin.org", "custom_domain": true }
+  ]
+}
